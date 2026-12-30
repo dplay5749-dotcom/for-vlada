@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новогоднее приглашение ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow"></canvas>
+  <div id="loveRain"></div>
+
+  <main>
+    <section id="envelopeScreen" class="screen">
+      <p class="small-heading">Для самого дорогого человека ❤️</p>
+
+      <div class="envelope" id="envelope">
+        <div class="letter-preview">Для тебя ❤️</div>
+        <div class="envelope-back"></div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+        <div class="heart-seal">♥</div>
+      </div>
+
+      <h1>У тебя есть письмо</h1>
+      <p>Открой его, чтобы узнать кое-что особенное...</p>
+      <button id="openEnvelope">Открыть письмо ❤️</button>
+    </section>
+
+    <section id="invitation" class="screen hidden">
+      <p class="small-heading">31 декабря 2026 ❤️</p>
+      <h1>С Новым годом, моя любимая!</h1>
+      <p class="intro">
+        Я хочу начать этот год с тобой.
+        Давай проведём один из первых дней нового года вместе?
+      </p>
+
+      <h2>Где проведём время?</h2>
+
+      <div class="choices">
+        <button class="choice" data-place="home">🏠 У меня дома</button>
+        <button class="choice" data-place="cinema">🎬 В кино</button>
+      </div>
+
+      <div id="homeFields" class="fields hidden">
+        <h2>Наш вечер дома 🍿</h2>
+
+        <label for="arrivalTime">Во сколько ты придёшь?</label>
+        <input type="time" id="arrivalTime">
+
+        <label for="movie">Какой фильм посмотрим?</label>
+        <input type="text" id="movie" placeholder="Напиши название фильма...">
+
+        <label for="snacks">Что купим вкусненького?</label>
+        <textarea id="snacks" placeholder="Чипсы, напитки, сладости..."></textarea>
+
+        <label for="note">Что-нибудь ещё? (необязательно)</label>
+        <textarea id="note" placeholder="Твои пожелания ❤️"></textarea>
+
+        <button id="submitHome">Подтвердить ❤️</button>
+      </div>
+
+      <div id="cinemaFields" class="fields hidden">
+        <h2>Наш поход в кино 🎬</h2>
+
+        <label for="cinemaDate">Выбери удобную дату:</label>
+        <select id="cinemaDate">
+          <option value="">Выбери дату</option>
+          <option>2 января 2027</option>
+          <option>3 января 2027</option>
+          <option>4 января 2027</option>
+          <option>5 января 2027</option>
+          <option>6 января 2027</option>
+          <option>7 января 2027</option>
+          <option>8 января 2027</option>
+        </select>
+
+        <p class="important">Ответ «не знаю» не принимается ❤️</p>
+        <p class="hint">
+          Напиши мне, и мы вместе выберем фильм и время.
+        </p>
+
+        <button id="submitCinema">Подтвердить ❤️</button>
+      </div>
+    </section>
+
+    <section id="finalLetter" class="screen hidden">
+      <div class="final-card">
+        <div class="final-heart">❤️</div>
+        <h1>С Новым годом!</h1>
+
+        <div class="final-text">
+          <h2>С Новым годом, моя любимая!</h2>
+
+          <p>Когда часы бьют полночь и старый год остаётся позади, мне хочется сказать тебе самое главное. Я безумно рад, что в прошлом году судьба свела нас и я встретил именно тебя. Ты стала тем самым человеком, рядом с которым хочется замедляться, мечтать, молчать о своём и смеяться до слёз. Этот год подарил мне ощущение дома — не в стенах, а в твоих руках, голосе и взгляде.</p>
+
+          <p>Нам не всегда было легко, и я очень ценю, что мы прошли через все ссоры и недопонимания вместе. Раньше я думал, что идеальные отношения — это когда совсем нет трений, но с тобой я понял другое: настоящая близость проверяется именно тем, как двое умеют слышать друг друга, мириться, прощать и держаться друг за друга даже в сложные моменты. Каждое «прости» и каждое примирение делали нас только крепче и честнее.</p>
+
+          <p>В новом году я хочу дать тебе одно простое, но твёрдое обещание: я буду заботиться о тебе и любить тебя по-настоящему. Не на словах и не только в праздники, а в мелочах — в тёплом чае по вечерам, в поддержке, когда ты устала, в уважении к твоим чувствам и в готовности быть рядом, когда всё идёт не по плану. Я хочу, чтобы рядом со мной ты чувствовала себя в безопасности, нужной и самой красивой.</p>
+
+          <p>Пусть в наступающем году у нас будет меньше поводов для обид и больше поводов для гордости за нас, долгих прогулок, тёплых встреч и общих побед. Спасибо тебе за то, что ты есть. С Новым годом, родная!</p>
+        </div>
+
+        <div class="final-end">С любовью ❤️</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
