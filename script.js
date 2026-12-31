@@ -1,4 +1,3 @@
-
 const FORMSPREE_URL = "https://formspree.io/f/xqpbjqbb"
 
 // Элементы сайта
