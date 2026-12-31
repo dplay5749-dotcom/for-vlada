@@ -424,3 +424,58 @@ textarea {
     padding: 6px;
   }
 }
+
+/* Исправление фотографий и романтических рамок */
+
+.photo-gallery {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  width: 100%;
+  max-width: 650px;
+  margin: 30px auto;
+}
+
+.photo-frame {
+  position: relative;
+  width: 240px !important;
+  height: 290px !important;
+  flex: 0 1 240px;
+  padding: 9px;
+  background: linear-gradient(135deg, #fff0f5, #e98da9, #a52b50);
+  border: 3px solid #ffd1df;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #ff7199aa;
+  overflow: hidden;
+}
+
+.photo-frame img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 12px;
+  border: 1px solid white;
+}
+
+.photo-frame span {
+  position: absolute;
+  bottom: 14px;
+  right: 15px;
+  font-size: 23px;
+  z-index: 2;
+}
+
+@media (max-width: 600px) {
+  .photo-gallery {
+    gap: 12px;
+  }
+
+  .photo-frame {
+    width: 43vw !important;
+    height: 220px !important;
+    flex-basis: 43vw;
+  }
+}
