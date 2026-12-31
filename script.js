@@ -1,4 +1,5 @@
-const FORMSPREE_URL = "https://formspree.io/f/xqpbjqbb"
+
+const FORMSPREE_URL = "https://formspree.io/f/xqpbjqbb";
 
 // Элементы сайта
 const envelopeScreen = document.getElementById("envelopeScreen");
@@ -10,7 +11,6 @@ const openButton = document.getElementById("openEnvelope");
 
 const homeFields = document.getElementById("homeFields");
 const cinemaFields = document.getElementById("cinemaFields");
-
 
 // Анимация сердечек и надписей
 function createLoveRain() {
@@ -35,7 +35,6 @@ function createLoveRain() {
   }
 }
 
-
 // Открытие конверта
 openButton.addEventListener("click", () => {
   openButton.disabled = true;
@@ -49,7 +48,6 @@ openButton.addEventListener("click", () => {
     createLoveRain();
   }, 1200);
 });
-
 
 // Выбор места встречи
 let selectedPlace = "";
@@ -75,7 +73,6 @@ document.querySelectorAll(".choice").forEach(button => {
   });
 });
 
-
 // Показ финального письма
 function showFinalLetter() {
   invitation.classList.add("hidden");
@@ -88,7 +85,6 @@ function showFinalLetter() {
     behavior: "smooth"
   });
 }
-
 
 // Отправка ответа через Formspree
 async function sendAnswer(data, button) {
@@ -137,7 +133,6 @@ async function sendAnswer(data, button) {
   }
 }
 
-
 // Подтверждение вечера дома
 document.getElementById("submitHome").addEventListener("click", function () {
   const arrivalTime = document.getElementById("arrivalTime").value;
@@ -159,7 +154,6 @@ document.getElementById("submitHome").addEventListener("click", function () {
   sendAnswer(data, this);
 });
 
-
 // Подтверждение похода в кино
 document.getElementById("submitCinema").addEventListener("click", function () {
   const date = document.getElementById("cinemaDate").value;
@@ -180,7 +174,6 @@ document.getElementById("submitCinema").addEventListener("click", function () {
 
   sendAnswer(data, this);
 });
-
 
 // Снег
 const canvas = document.getElementById("snow");
