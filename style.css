@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
 
 * {
@@ -85,7 +86,7 @@ button:hover {
   box-shadow: 0 10px 30px #ff719766;
 }
 
-/* Конверт */
+/* КОНВЕРТ */
 
 .envelope {
   width: 270px;
@@ -160,7 +161,7 @@ button:hover {
   opacity: 0;
 }
 
-/* Приглашение */
+/* ПРИГЛАШЕНИЕ */
 
 .intro {
   max-width: 650px;
@@ -245,7 +246,7 @@ textarea {
   color: #eec5d0;
 }
 
-/* Финальное письмо */
+/* ФИНАЛЬНОЕ ПИСЬМО */
 
 .final-card {
   width: min(850px, 95vw);
@@ -293,70 +294,73 @@ textarea {
   margin-top: 25px;
 }
 
-/* НОВОЕ: ФОТОГРАФИИ В РОМАНТИЧЕСКИХ РАМКАХ */
+/* ФОТОГРАФИИ И РОМАНТИЧЕСКИЕ РАМКИ */
 
 .photo-gallery {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 25px;
-  width: 100%;
-  max-width: 750px;
-  margin: 30px auto;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 25px !important;
+  width: 100% !important;
+  max-width: 600px !important;
+  margin: 30px auto !important;
 }
 
 .photo-frame {
-  position: relative;
-  width: min(270px, 42vw);
-  height: 310px;
-  padding: 9px;
-  background: linear-gradient(145deg, #fff0f3, #eaa0b5, #a52b50);
-  border: 2px solid #ffd0dc;
-  border-radius: 18px;
+  display: block !important;
+  position: relative !important;
+  width: 230px !important;
+  height: 280px !important;
+  flex: 0 0 230px !important;
+  padding: 9px !important;
+  background: linear-gradient(
+    145deg,
+    #fff7f8,
+    #f1b4c6,
+    #b93662
+  ) !important;
+  border: 3px solid #ffe0e9 !important;
+  border-radius: 20px !important;
   box-shadow:
-    0 0 15px #ff719766,
-    0 12px 35px #0007;
-  overflow: hidden;
-  transition: transform .35s ease, box-shadow .35s ease;
+    0 0 12px #ffb2c9,
+    0 0 30px #ff719966,
+    0 12px 30px #0007 !important;
+  overflow: hidden !important;
+  transition: transform .3s ease, box-shadow .3s ease !important;
 }
 
 .photo-frame:hover {
-  transform: translateY(-7px) rotate(-1deg) scale(1.03);
-  box-shadow:
-    0 0 25px #ff7199aa,
-    0 15px 40px #0009;
+  transform: translateY(-6px) scale(1.02) !important;
+  box-shadow: 0 0 35px #ff7199cc !important;
 }
 
 .photo-frame img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  border-radius: 11px;
-  border: 1px solid #ffffff80;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: cover !important;
+  border-radius: 11px !important;
+  border: 1px solid #ffffffcc !important;
 }
 
 .photo-frame span {
-  position: absolute;
-  bottom: 15px;
-  right: 17px;
-  font-size: 24px;
-  filter: drop-shadow(0 2px 5px #000);
+  position: absolute !important;
+  bottom: 14px !important;
+  right: 15px !important;
+  font-size: 24px !important;
+  z-index: 3 !important;
+  filter: drop-shadow(0 2px 5px #000) !important;
   pointer-events: none;
 }
 
 .final-gallery {
-  margin-top: 35px;
-  margin-bottom: 10px;
+  margin-top: 35px !important;
 }
 
-.final-gallery .photo-frame {
-  border-color: #d77b98;
-  box-shadow: 0 8px 25px #a6295340;
-}
-
-/* Сердца и надписи */
+/* СЕРДЦА И НАДПИСИ */
 
 #loveRain {
   position: fixed;
@@ -393,7 +397,13 @@ textarea {
   }
 }
 
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+
 @media (max-width: 600px) {
+  .screen {
+    padding: 35px 12px;
+  }
+
   .final-text {
     font-size: 15px;
     line-height: 1.8;
@@ -408,74 +418,14 @@ textarea {
     width: 100%;
   }
 
-  .screen {
-    padding: 35px 15px;
-  }
-
-  /* Фотографии на телефоне */
   .photo-gallery {
-    gap: 12px;
-    margin: 22px auto;
-  }
-
-  .photo-frame {
-    width: min(44vw, 190px);
-    height: 230px;
-    padding: 6px;
-  }
-}
-
-/* Исправление фотографий и романтических рамок */
-
-.photo-gallery {
-  display: flex !important;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 25px;
-  width: 100%;
-  max-width: 650px;
-  margin: 30px auto;
-}
-
-.photo-frame {
-  position: relative;
-  width: 240px !important;
-  height: 290px !important;
-  flex: 0 1 240px;
-  padding: 9px;
-  background: linear-gradient(135deg, #fff0f5, #e98da9, #a52b50);
-  border: 3px solid #ffd1df;
-  border-radius: 20px;
-  box-shadow: 0 0 20px #ff7199aa;
-  overflow: hidden;
-}
-
-.photo-frame img {
-  display: block;
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-  border-radius: 12px;
-  border: 1px solid white;
-}
-
-.photo-frame span {
-  position: absolute;
-  bottom: 14px;
-  right: 15px;
-  font-size: 23px;
-  z-index: 2;
-}
-
-@media (max-width: 600px) {
-  .photo-gallery {
-    gap: 12px;
+    gap: 12px !important;
   }
 
   .photo-frame {
     width: 43vw !important;
     height: 220px !important;
-    flex-basis: 43vw;
+    flex-basis: 43vw !important;
+    padding: 6px !important;
   }
 }
